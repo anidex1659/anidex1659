@@ -1,7 +1,7 @@
 <div align="center">
 
 <img 
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=F5E0DC&center=true&vCenter=true&width=900&lines=ANIDEX;Building+Weird+Useful+Things;AI+%7C+Games+%7C+3D+Art+%7C+Web;Welcome+to+my+cozy+dev+space" 
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=F5E0DC&center=true&vCenter=true&width=900&lines=ANIDEX;Building+Weird+Useful+Things;AI+%7C+Games+%7C+3D+Art+%7C+Web;" 
 alt="Typing SVG" 
 />
 
