@@ -63,7 +63,7 @@ Status   :: Learning • Building • Experimenting
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb,godot,blender,vscode,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb,bootstrap,androidstudio,kotlin,godot,blender,vscode,git,github&theme=dark" />
 
 </div>
 
